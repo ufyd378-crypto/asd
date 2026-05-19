@@ -1,0 +1,11 @@
+{
+  "daily_limit": 99999999,
+  "days": {
+    "2026-05-17": {
+      "date": "2026-05-17",
+      "spent": 0,
+      "bought": 0,
+      "last_purchase_ts": 0.0
+    }
+  }
+}

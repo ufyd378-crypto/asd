@@ -1,0 +1,74 @@
+[
+  {
+    "lot_id": 10976280,
+    "name": "Шорты джинсовые WET",
+    "price": 80000,
+    "rule_name": "Шорты джинсовые WET",
+    "timestamp": 1779016896.9884875,
+    "status": "skipped: lot disappeared"
+  },
+  {
+    "lot_id": 10976381,
+    "name": "Ролики",
+    "price": 3000000,
+    "rule_name": "Ролики",
+    "timestamp": 1779017142.7516925,
+    "status": "skipped: lot click missed"
+  },
+  {
+    "lot_id": 10976381,
+    "name": "Ролики",
+    "price": 3000000,
+    "rule_name": "Ролики",
+    "timestamp": 1779017161.0950687,
+    "status": "skipped: lot disappeared"
+  },
+  {
+    "lot_id": 10977581,
+    "name": "Джинсы свободные(K)",
+    "price": 333,
+    "rule_name": "Джинсы свободные(K)",
+    "timestamp": 1779020607.456484,
+    "status": "skipped: lot disappeared"
+  },
+  {
+    "lot_id": 10980130,
+    "name": "Патронташ",
+    "price": 1455555,
+    "rule_name": "Патронташ",
+    "timestamp": 1779028148.189763,
+    "status": "skipped: lot disappeared"
+  },
+  {
+    "lot_id": 10992858,
+    "name": "Свитер Dion Kristmas",
+    "price": 29999,
+    "rule_name": "Свитер Dion Kristmas",
+    "timestamp": 1779089412.436358,
+    "status": "skipped: lot click missed"
+  },
+  {
+    "lot_id": 10992864,
+    "name": "Свитер Dion Kristmas",
+    "price": 29999,
+    "rule_name": "Свитер Dion Kristmas",
+    "timestamp": 1779089420.7525427,
+    "status": "skipped: lot click missed"
+  },
+  {
+    "lot_id": 10992864,
+    "name": "Свитер Dion Kristmas",
+    "price": 29999,
+    "rule_name": "Свитер Dion Kristmas",
+    "timestamp": 1779089429.1330755,
+    "status": "skipped: lot click missed"
+  },
+  {
+    "lot_id": 10992864,
+    "name": "Свитер Dion Kristmas",
+    "price": 29999,
+    "rule_name": "Свитер Dion Kristmas",
+    "timestamp": 1779089438.7101488,
+    "status": "skipped: lot click missed"
+  }
+]

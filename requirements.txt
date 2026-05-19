@@ -1,0 +1,12 @@
+PyQt6>=6.5
+httpx[http2]>=0.27
+psutil>=5.9
+Pillow>=10.0
+keyboard>=0.13
+pyautogui>=0.9
+numpy>=1.24
+orjson>=3.9
+
+# Legacy (app.py) — не нужны для main.py
+# customtkinter==5.2.2
+# websockets>=12.0

@@ -1,0 +1,7 @@
+{
+  "after_lot_click": 3.0,
+  "after_scroll": 1.5,
+  "after_buy_click": 2.0,
+  "after_confirm_click": 2.0,
+  "after_back_click": 1.5
+}
